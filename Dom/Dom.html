@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>DOM Practice</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    .box {
+      width: 200px;
+      height: 100px;
+      background-color: lightblue;
+      margin: 10px 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .highlight {
+      background-color: yellow;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1 id="title">DOM Practice Page</h1>
+
+  <p id="para">This is a paragraph for DOM operations.</p>
+
+  <button id="btn" onclick="console.log('button was clicked'); console.log('apna college')">Click Me</button>
+
+  <div class="box">Box 1</div>
+  <div class="box">Box 2</div>
+
+  <ul id="list">
+    <li>Item 1</li>
+    <li>Item 2</li>
+  </ul>
+
+  <input type="text" id="input" placeholder="Type something..." />
+  <script src="Dom.js"></script>
+
+</body>
+</html>
